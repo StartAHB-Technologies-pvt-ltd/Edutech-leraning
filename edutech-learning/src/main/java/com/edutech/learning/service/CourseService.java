@@ -5,5 +5,5 @@ import com.edutech.learning.model.Course;
 
 public interface CourseService {
 
-    Course createCourse(CourseRequestDto request);
+    Course createCourse(CourseRequestDto request, String instructorEmail);
 }
